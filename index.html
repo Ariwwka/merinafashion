@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MERINA — soft things, sharp looks</title>
+  <meta name="description" content="Merina — super cute, fashionable, feminine pieces. Tops, skirts, slips and everything sweet.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- announcement -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>free shipping over $75</span><span>new drop every friday</span>
+      <span>10% off your first order</span><span>made with love, worn with attitude</span>
+      <span>free shipping over $75</span><span>new drop every friday</span>
+      <span>10% off your first order</span><span>made with love, worn with attitude</span>
+    </div>
+  </div>
+
+  <!-- header -->
+  <header class="header">
+    <div class="wrap header__inner">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="nav" id="site-nav">
+        <a href="#shop">Shop</a>
+        <a href="#new">New In</a>
+        <a href="#story">About</a>
+      </nav>
+      <a href="#" class="logo">MER<span>I</span>NA</a>
+      <div class="header__right">
+        <button class="cart-btn" id="cart-open">
+          Bag
+          <span class="cart-btn__count" id="cart-count" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">the new feminine</p>
+        <h1>
+          <span><span>soft</span></span>
+          <span><span>things,</span></span>
+          <span><span><em>sharp</em> looks</span></span>
+        </h1>
+        <p>Corsets, bows, slips and the kind of pieces that make people ask where you got it. Welcome to Merina.</p>
+        <div class="hero__cta">
+          <a href="#shop" class="btn btn--primary">Shop the drop →</a>
+          <a href="#story" class="btn btn--ghost">Our story</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <div class="hero__tile hero__tile--1"><span>new in</span></div>
+        <div class="hero__tile hero__tile--2"><span>bestsellers</span></div>
+        <div class="hero__tile hero__tile--3"></div>
+        <span class="sparkle sparkle--a">✦</span>
+        <span class="sparkle sparkle--b">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- value strip -->
+  <div class="strip wrap">
+    <span>limited drops</span>
+    <span>size inclusive</span>
+    <span>easy 30-day returns</span>
+    <span>shipped worldwide</span>
+  </div>
+
+  <!-- shop grid -->
+  <section class="shop" id="shop">
+    <div class="wrap">
+      <div class="section-head" id="new">
+        <h2>The <em>latest</em> drop</h2>
+        <p>Hand-picked pieces, restocked weekly. Once it's gone, it's gone.</p>
+      </div>
+      <div class="grid" id="product-grid">
+        <p class="empty">Loading the prettiest things…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- story -->
+  <section class="story" id="story">
+    <div class="wrap story__inner">
+      <div class="story__copy">
+        <h2>Made for the <em>main character</em></h2>
+        <p>Merina started with one idea: feminine shouldn't mean forgettable. Every piece is designed to feel soft, look sharp, and turn an ordinary day into a moment. Sweet, but never sorry.</p>
+        <p style="margin-top:18px"><a href="#shop" class="btn btn--ghost">Shop now →</a></p>
+      </div>
+      <div class="story__card"><span>Merina</span></div>
+    </div>
+  </section>
+
+  <!-- newsletter -->
+  <section class="news">
+    <div class="wrap">
+      <h2>Get on the <em>list</em></h2>
+      <p>First dibs on drops, secret sales, and 10% off your first order.</p>
+      <div class="news__form">
+        <input type="email" placeholder="your@email.com" aria-label="Email">
+        <button class="btn btn--primary" onclick="document.getElementById('toast').textContent='You\'re on the list ♡';document.getElementById('toast').classList.add('show');setTimeout(()=>document.getElementById('toast').classList.remove('show'),2200)">Join</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div class="footer__brand">MER<span>I</span>NA</div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4>Shop</h4>
+            <a href="#shop">New In</a><a href="#shop">Tops</a>
+            <a href="#shop">Skirts</a><a href="#shop">Dresses</a>
+          </div>
+          <div class="footer__col">
+            <h4>Help</h4>
+            <a href="#">Shipping</a><a href="#">Returns</a>
+            <a href="#">Size Guide</a><a href="#">Contact</a>
+          </div>
+          <div class="footer__col">
+            <h4>Follow</h4>
+            <a href="#">Instagram</a><a href="#">TikTok</a><a href="#">Pinterest</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Merina. All rights reserved.</span>
+        <span>Made with love ♡</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- cart drawer -->
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping bag">
+    <div class="drawer__head">
+      <h3>Your Bag</h3>
+      <button id="cart-close" aria-label="Close">✕</button>
+    </div>
+    <div class="cart__items" id="cart-items"></div>
+    <div class="drawer__foot">
+      <div class="subtotal">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <button class="checkout-btn" id="cart-checkout" disabled>Checkout</button>
+      <p class="drawer__note">Shipping &amp; taxes calculated at checkout</p>
+    </div>
+  </aside>
+
+  <!-- quick view -->
+  <div class="modal" id="quickview" aria-label="Product quick view">
+    <div class="modal__card">
+      <div class="modal__media"><img id="qv-img" src="" alt=""></div>
+      <div class="modal__body">
+        <button class="modal__close" id="qv-close" aria-label="Close">✕</button>
+        <h2 id="qv-title"></h2>
+        <div class="modal__price" id="qv-price"></div>
+        <p class="modal__desc" id="qv-desc"></p>
+        <p class="modal__label">Select size</p>
+        <div class="sizes" id="qv-sizes"></div>
+        <button class="modal__add" id="qv-add" disabled>Add to bag</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- toast + demo pill -->
+  <div class="toast" id="toast"></div>
+  <div class="pill" id="connection-pill">Preview mode — <b>connect Shopify</b> in&nbsp;js/config.js</div>
+
+  <!-- scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/shopify.js"></script>
+  <script src="js/store.js"></script>
+</body>
+</html>

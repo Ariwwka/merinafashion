@@ -1,0 +1,4 @@
+# Netlify deploy config — no build step, this is a static site.
+[build]
+  publish = "."
+  command = ""

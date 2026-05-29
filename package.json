@@ -1,0 +1,11 @@
+{
+  "name": "merina-storefront",
+  "version": "1.0.0",
+  "description": "Merina — a feminine fashion storefront wired for Shopify (headless Storefront API).",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["shopify", "storefront", "fashion", "ecommerce", "headless"],
+  "license": "MIT"
+}
